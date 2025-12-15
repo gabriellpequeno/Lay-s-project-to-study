@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, rgba(255, 166, 0, 1) 0%, rgba(247, 113, 30, 1) 48%, rgba(255, 51, 0, 1) 100%);
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+nav {
+    position: fixed;
+    display: inline;
+    height: 80px;
+    width: 100vw;
+    background-color: rgba(153, 29, 25, 0.623);
+    box-shadow: 0px 4px 10px 2px rgba(123, 14, 14, 0.644);
+    z-index: 100;
+}
+
+nav .logo img {
+    width: 50px;
+    position: absolute;
+    top: 15px;
+    left: 280px;
+    transition: all 0.4s ease;
+}
+
+nav .btn_nav {
+    font-family: Helvetica, sans-serif;
+    position: absolute;
+    top: 30px;
+    right: 280px;
+}
+
+nav .btn_nav a {
+    margin-left: 40px;
+    font-size: 16px;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+
+nav .btn_nav a:hover {
+    color: rgb(163, 163, 163);
+
+}
+
+nav .logo img:hover {
+    width: 55px;
+}
+
+/*Chilitão da massa*/
+@keyframes SlideIn {
+    from {
+        transform: translateX(800px);
+        rotate: -20deg;
+    }
+
+    to {
+        transform: translate(0);
+        rotate: 15deg;
+    }
+}
+
+#main_image {
+    position: absolute;
+    width: 1000px;
+    top: 1px;
+    background-color: transparent;
+    right: 90px;
+    rotate: 15deg;
+    z-index: 1;
+    animation: SlideIn 1s ease-out;
+}
+
+@keyframes SlideDown {
+    from {
+        transform: translatey(-800px);
+        rotate: 50deg;
+    }
+
+    to {
+        transform: translate(0);
+        rotate: -15deg;
+    }
+}
+
+#image {
+    position: absolute;
+    background-color: transparent;
+    right: 730px;
+    top: 180px;
+    width: 400px;
+    rotate: -15deg;
+    z-index: 2;
+    animation: SlideDown 1s ease-out;
+}
+
+#image_body {
+    position: fixed;
+    right: 5px;
+}
+
+/*bloco de texto*/
+
+#text_body {
+    font-family: "Cherry Bomb One", system-ui;
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    position: fixed;
+}
+
+#text_body article {
+    position: absolute;
+    top: 34vh;
+    left: 280px;
+    width: 800px;
+    background-color: transparent;
+}
+
+#text_body article h1 {
+    font-size: 80px;
+    line-height: 70px;
+    margin-bottom: 20px;
+    background-color: transparent;
+}
+
+#text_body article p {
+    font-family: Helvetica, sans-serif;
+    background-color: transparent;
+    font-size: 20px;
+    width: 400px;
+}
+
+#text_body article .btn_fake {
+    cursor: pointer;
+    background-color: #FFA600;
+    width: 120px;
+    padding: 12px;
+    margin-top: 18px;
+    border-radius: 40px;
+    transition: all 0.4s ease;
+}
+
+#text_body article .btn_fake:hover {
+    background-color: #c24008;
+}
+
+#text_body article .btn_fake p {
+    margin-right: 10px;
+    text-indent: 10px;
+    width: 100;
+}
